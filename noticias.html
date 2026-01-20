@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notícias - Sindicom Santo Amaro</title>
+  <meta name="description" content="Notícias e atualizações do Sindicom Santo Amaro, integradas ao Blogger.">
+  <meta name="keywords" content="notícias, blog, comércio, santo amaro, sindicato">
+  <link href="Arquivos/img/favicon.png" rel="icon">
+  <link href="Arquivos/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Lato:wght@300;400;700;900&family=Raleway:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="Arquivos/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="Arquivos/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="Arquivos/vendor/aos/aos.css" rel="stylesheet">
+  <link href="Arquivos/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="Arquivos/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="Arquivos/css/principal.css" rel="stylesheet">
+  <link href="Arquivos/css/icons.css" rel="stylesheet">
+  <link href="Arquivos/css/events.css" rel="stylesheet">
+</head>
+<body class="index-page">
+  <header id="header" class="header sticky-top">
+    <div class="topbar d-flex align-items-center light-background">
+      <div class="container d-flex justify-content-center justify-content-md-between">
+        <div class="contact-info d-flex align-items-center">
+          <i class="bi bi-envelope d-flex align-items-center"><a href="mailto:sindicomsantoamaro@hotmail.com">sindicomsantoamaro@hotmail.com</a></i>
+          <i class="bi bi-phone d-flex align-items-center ms-4"><span>(75) 98131-2855</span></i>
+        </div>
+        <div class="social-links d-none d-md-flex align-items-center">
+          <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+    <div class="branding d-flex align-items-cente">
+      <div class="container position-relative d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="Arquivos/img/logo/sidicom.png" alt="Logotipo Sindicom Santo Amaro" class="logo-img">
+          <h1 class="sitename visually-hidden">Sindicom Santo Amaro</h1>
+        </a>
+        <nav id="navmenu" class="navmenu" aria-label="Menu principal">
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre</a></li>
+            <li><a href="#" class="active">Notícias</a></li>
+            <li><a href="contact.html">Contato</a></li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list" aria-label="Alternar navegação"></i>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="section light-background" id="news-overview">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-lg-7" data-aos="fade-up" data-aos-delay="50">
+            <span class="badge bg-primary px-3 py-2 mb-3">Atualizações do comércio</span>
+            <h2 class="mb-3">Notícias, campanhas e comunicados oficiais</h2>
+            <p class="mb-3">Aqui você acompanha os destaques e publicações do nosso Blog (Blogger) integrados ao site do Sindicom Santo Amaro.</p>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="150">
+            <div class="p-4 rounded-3 bg-white shadow-sm border">
+              <h4 class="mb-2 d-flex align-items-center"><i class="bi bi-rss me-2 text-primary"></i>Como integrar o Blogger</h4>
+              <ul class="small mb-0">
+                <li>Use o iframe incorporado ou o feed RSS/JSON para listar posts.</li>
+                <li>Para iframe, copie o código de incorporação do Blogger e cole abaixo.</li>
+                <li>Para feed, podemos consumir a API pública e renderizar cards.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="news-embed">
+      <div class="container">
+        <div class="section-title" data-aos="fade-up">
+          <h2>Publicações</h2>
+          <p>Embed padrão do Blogger (substitua pela sua URL).</p>
+        </div>
+        <div class="ratio ratio-16x9" data-aos="fade-up" data-aos-delay="100">
+          <iframe src="https://conecctatecnologia.blogspot.com/2024/05/automacao-do-whatsapp-para-delivery.html" title="Blogger" loading="lazy" referrerpolicy="no-referrer" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="news-list">
+      <div class="container">
+        <div class="section-title" data-aos="fade-up">
+          <h2>Destaques recentes</h2>
+          <p>Esta grade pode ser preenchida via API do Blogger.</p>
+        </div>
+        <div class="row gy-4" id="blog-grid">
+          <!-- Cards serão preenchidos via JS quando integrarmos o feed -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="footer-top">
+      <div class="container">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html" class="logo d-flex align-items-center">
+              <span class="sitename">Fecomécio</span>
+            </a>
+            <div class="footer-contact pt-3">
+              <p>Av. Viana Bandeira - Centro</p>
+              <p>Santo Amaro - BA 44200-000</p>
+              <p class="mt-3"><strong>Telefone:</strong> <span>(75) 98131-2855</span></p>
+              <p><strong>E-mail:</strong> <span>sindicomsantoamaro@hotmail.com</span></p>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Links Úteis</h4>
+            <ul>
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="about.html">Sobre nós</a></li>
+              <li><a href="noticias.html">Notícias</a></li>
+              <li><a href="#">Termos de serviço</a></li>
+              <li><a href="#">Política de privacidade</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Nossos Serviços</h4>
+            <ul>
+              <li><a href="assessoria-juridica.html">Assessoria Sindical</a></li>
+              <li><a href="certidoes.html">Certidões</a></li>
+              <li><a href="certificado-digital.html">Certificado Digital</a></li>
+              <li><a href="calculo-contribuicao.html">Cálculo de Contribuição</a></li>
+              <li><a href="clube-fecomercio.html">Clube Fecomécio</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Recursos</h4>
+            <ul>
+              <li><a href="#">Molestiae accusamus iure</a></li>
+              <li><a href="#">Excepturi dignissimos</a></li>
+              <li><a href="#">Suscipit distinctio</a></li>
+              <li><a href="#">Dilecta</a></li>
+              <li><a href="#">Sit quas consectetur</a></li>
+            </ul>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Institucional</h4>
+            <ul>
+              <li><a href="#">Ipsam</a></li>
+              <li><a href="#">Laudantium dolorum</a></li>
+              <li><a href="#">Dinera</a></li>
+              <li><a href="#">Trodelas</a></li>
+              <li><a href="#">Flexo</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="copyright text-center">
+      <div class="container d-flex flex-column flex-lg-row justify-content-center justify-content-lg-between align-items-center">
+        <div class="d-flex flex-column align-items-center align-items-lg-start">
+          <div>© Copyright <strong><span>Sindicom Santo Amaro</span></strong>. Todos os direitos reservados</div>
+          <div class="credits">Desenvolvido por <a href="#">Coneccta Sistemas</a></div>
+        </div>
+        <div class="social-links order-first order-lg-last mb-3 mb-lg-0">
+          <a href=""><i class="bi bi-facebook"></i></a>
+          <a href=""><i class="bi bi-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <div id="preloader"><div></div><div></div><div></div><div></div></div>
+  <script src="Arquivos/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="Arquivos/vendor/php-email-form/validate.js"></script>
+  <script src="Arquivos/vendor/aos/aos.js"></script>
+  <script src="Arquivos/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="Arquivos/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="Arquivos/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="Arquivos/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="Arquivos/vendor/swiper/swiper-bundle.min.js"></script>
+  <script>
+    // Exemplo de consumo de RSS/JSON do Blogger (placeholder)
+    // Quando tiver a URL do feed, podemos fazer fetch e montar cards
+    // fetch('URL_DO_FEED').then(r => r.json()).then(data => { /* render */ });
+  </script>
+  <script src="Arquivos/js/Principal.js"></script>
+</body>
+</html>
